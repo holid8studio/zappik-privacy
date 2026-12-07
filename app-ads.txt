@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad / Privacy Policy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 24px 20px;
+      background-color: #ffffff;
+    }
+    h1 { font-size: 1.8rem; border-bottom: 2px solid #e5e7eb; padding-bottom: 10px; }
+    h2 { font-size: 1.25rem; margin-top: 28px; color: #111827; }
+    p, li { color: #374151; }
+    .lang-divider { margin: 48px 0; border: 0; border-top: 2px dashed #d1d5db; }
+    .badge { display: inline-block; background: #eef2ff; color: #3730a3; padding: 4px 10px; border-radius: 6px; font-size: 0.85rem; font-weight: 600; }
+  </style>
+</head>
+<body>
+
+  <span class="badge">ESPAÑOL</span>
+  <h1>Política de Privacidad</h1>
+  <p><strong>Última actualización:</strong> Diciembre de 2026</p>
+  <p>Esta Política de Privacidad describe cómo nuestras aplicaciones móviles (<strong>Zappik</strong> y <strong>KronoWOD</strong>, en adelante, "la Aplicación") tratan la información del usuario.</p>
+
+  <h2>1. Procesamiento 100% local y sin cuentas</h2>
+  <p>La Aplicación funciona de manera local en tu dispositivo. <strong>No recopilamos, almacenamos ni transmitimos a servidores propios</strong> tus fotografías, vídeos, marcas deportivas, historial ni datos personales. No es necesario crear una cuenta ni iniciar sesión para utilizar la Aplicación.</p>
+
+  <h2>2. Permisos del dispositivo</h2>
+  <ul>
+    <li><strong>Acceso a fotos y vídeos (Galería):</strong> Utilizado exclusivamente para mostrar, organizar o eliminar los archivos multimedia que el propio usuario seleccione de forma manual dentro de su dispositivo.</li>
+    <li><strong>Cámara y micrófono (si aplica):</strong> Utilizado únicamente cuando el usuario activa de forma voluntaria la función de grabación de vídeo con temporizador en pantalla, guardando el archivo directamente en la galería local del dispositivo.</li>
+    <li><strong>Notificaciones:</strong> Utilizadas exclusivamente para enviar recordatorios locales programados por el propio usuario en su dispositivo.</li>
+  </ul>
+
+  <h2>3. Publicidad y servicios de terceros (Google AdMob)</h2>
+  <p>La Aplicación es gratuita y se financia mediante anuncios proporcionados por <strong>Google AdMob</strong>. Para mostrar anuncios relevantes y medir su rendimiento, Google puede recopilar y procesar determinados datos técnicos de forma automatizada, tales como:</p>
+  <ul>
+    <li>Identificador de publicidad del dispositivo (Advertising ID).</li>
+    <li>Dirección IP aproximada (para determinar el país/región y cumplir con la normativa GDPR).</li>
+    <li>Datos técnicos del dispositivo (modelo, versión del sistema operativo, idioma) e interacciones básicas con los anuncios.</li>
+  </ul>
+  <p>Puedes consultar cómo Google gestiona los datos en su <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Política de Privacidad y Condiciones de Google</a>. Si resides en el Espacio Económico Europeo (EEE) o Reino Unido, puedes gestionar o revocar tu consentimiento en cualquier momento desde la sección <strong>Ajustes > Opciones de privacidad</strong> dentro de la Aplicación.</p>
+
+  <h2>4. Privacidad de menores</h2>
+  <p>La Aplicación no está dirigida a menores de 13 años y no recopila intencionadamente información personal de niños.</p>
+
+  <h2>5. Contacto</h2>
+  <p>Si tienes cualquier duda sobre esta Política de Privacidad, puedes contactar con el desarrollador en: <strong>holid8studio@gmail.com</strong></p>
+
+  <hr class="lang-divider">
+
+  <span class="badge">ENGLISH</span>
+  <h1>Privacy Policy</h1>
+  <p><strong>Last updated:</strong> December 2026</p>
+  <p>This Privacy Policy describes how our mobile applications (<strong>Zappik</strong> and <strong>KronoWOD</strong>, hereinafter "the Application") handle user information.</p>
+
+  <h2>1. 100% Local Processing & No Accounts</h2>
+  <p>The Application operates locally on your device. <strong>We do not collect, store, or transmit to external servers</strong> your photos, videos, workout logs, personal records, or personal data. No account registration or login is required.</p>
+
+  <h2>2. Device Permissions</h2>
+  <ul>
+    <li><strong>Photos and Videos Access (Gallery):</strong> Used strictly to display, organize, or delete media files manually selected by the user on their own device.</li>
+    <li><strong>Camera & Microphone (where applicable):</strong> Used solely when the user voluntarily activates the in-app workout video recording feature, saving the resulting video directly to the device's local gallery.</li>
+    <li><strong>Notifications:</strong> Used exclusively to deliver local reminders scheduled by the user on their device.</li>
+  </ul>
+
+  <h2>3. Advertising & Third-Party Services (Google AdMob)</h2>
+  <p>The Application is free to use and supported by ads served through <strong>Google AdMob</strong>. To serve ads and measure performance, Google may automatically collect and process technical identifiers, including:</p>
+  <ul>
+    <li>Device Advertising ID.</li>
+    <li>Approximate IP address (for regional compliance such as GDPR).</li>
+    <li>Basic device information (device model, OS version, language) and ad interaction metrics.</li>
+  </ul>
+  <p>Learn more about how Google uses data at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google's Privacy & Terms</a>. Users in the European Economic Area (EEA) and the UK can manage or withdraw their ad consent at any time via <strong>Settings > Privacy Options</strong> inside the Application.</p>
+
+  <h2>4. Children's Privacy</h2>
+  <p>The Application is not directed to children under the age of 13 and does not knowingly collect personal information from children.</p>
+
+  <h2>5. Contact</h2>
+  <p>If you have any questions about this Privacy Policy, please contact the developer at: <strong>holid8studio@gmail.com</strong></p>
+
+</body>
+</html>
